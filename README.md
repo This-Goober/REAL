@@ -1,6 +1,6 @@
 <h1 align="center">🎬 REAL Pipeline</h1>
 
-<p align="center">🌐 <a href="https://this-goober.github.io/REAL/">Project page</a> · 📄 <a href="paper/himas-2027/REAL-HIMAS-2027.pdf">Technical report</a></p>
+<p align="center">🌐 <a href="https://this-goober.github.io/REAL/">Project page</a> · 📄 <a href="paper/REAL.pdf">Technical report</a></p>
 
 <p align="center"><b>A vision for AI-assisted video editing — and a running journal testing whether it's reachable, one capability at a time.</b></p>
 
@@ -135,7 +135,7 @@ REAL/
 ├── assets/                        diagrams & thumbnails used in the docs
 ├── bench/                         🧪 the assembly benchmark (synthetic labelled footage,
 │                                  reference EDL, FCPXML reader, 3-level scoring, baselines)
-├── paper/                         workshop-paper sections and figures
+├── paper/                         REAL paper (PDF)
 ├── journal/                       📓 ONGOING — the capability journal
 │   └── 001-word-anchor-snapping/  ★ entry 001: placements landing on the spoken word
 └── skills/
